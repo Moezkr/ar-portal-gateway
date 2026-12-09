@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.6.3f1
+CRC: 3561603803
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 5c67bc37ab98a11551e3e0ade18288ab
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5080b36a206dcfdb8885909af8d29ecf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7c2c32ddba6c1e76939bb273076187c2
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_GeneratedWorlds/winter_valley/World_winter_valley.prefab
+Dependencies: []

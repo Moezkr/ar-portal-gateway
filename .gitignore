@@ -1,0 +1,77 @@
+# =====================================================================
+#  AR Portal Dimension Gateway - what must NOT go to GitHub
+# =====================================================================
+
+# ---- Unity generated folders (both Unity projects) ----
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/.utmp/
+**/[Mm]emoryCaptures/
+ARPortalProject/[Bb]uild/
+ARPortalProject/[Bb]uilds/
+
+# ---- IDE / solution files (Unity regenerates them) ----
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pdb
+*.mdb
+
+# ---- Logs, status files, test output ----
+*.log
+*_status.txt
+phone_*.txt
+phone_screen.png
+walk_log*.txt
+EnvBuilder/scene_list.txt
+
+# ---- Paid / third-party source asset packs (licence: never publish) ----
+*.unitypackage
+new env/
+EnvBuilder/Assets/Heavy Station Kit/
+EnvBuilder/Assets/Heavy Station Kit.meta
+EnvBuilder/Assets/SCI_FI_MODULAR/
+EnvBuilder/Assets/SCI_FI_MODULAR.meta
+EnvBuilder/Assets/SciFi_level_Pack1/
+EnvBuilder/Assets/SciFi_level_Pack1.meta
+EnvBuilder/Assets/SciFiFacilitySector43/
+EnvBuilder/Assets/SciFiFacilitySector43.meta
+EnvBuilder/Assets/!GET_MORE_ASSETS_FOR_FREE/
+EnvBuilder/Assets/!GET_MORE_ASSETS_FOR_FREE.meta
+EnvBuilder/DisabledScripts/
+EnvBuilder/Assets/_Gen/
+EnvBuilder/Assets/_Gen.meta
+
+# ---- EnvBuilder working output (the clean server copy is ServerData_To_Upload_To_VPS/) ----
+EnvBuilder/ServerData/
+EnvBuilder/upload*/
+
+# ---- Builds ----
+*.apk
+*.aab
+
+# ---- Scratch / one-off files ----
+Claude outputs/
+EnvBuilder/FINISH_AND_UPLOAD.bat
+EnvBuilder/WALLS_AND_COVERS_UPLOAD.bat
+EnvBuilder/REMOVE_2_WORLDS_UPLOAD.bat
+EnvBuilder/REBUILD_3_WORLDS.bat
+EnvBuilder/BUILD_ALL_WORLDS.bat
+EnvBuilder/.vscode/
+ARPortalProject/.vscode/
+
+# ---- Reference file from another project (README uses docs/architecture.svg) ----
+/architecture.svg
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+COMMIT_README.bat

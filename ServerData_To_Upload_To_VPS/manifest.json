@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "baseUrl": "http://207.180.237.3/bundles/",
+  "thumbnailUrl": "http://207.180.237.3/thumbnails/",
+  "environments": [
+    {
+      "id": "fantasy_adventure",
+      "name": "Fantasy Adventure",
+      "biomeTag": "ENCHANTED FOREST",
+      "description": "Stylized waterfalls, lush meadows, birch & spruce forest and glowing crystals",
+      "bundleFile": "fantasy_adventure.bundle",
+      "thumbnailFile": "fantasy_adventure.png",
+      "sizeBytes": 7320142,
+      "sizeDisplay": "7.0 MB",
+      "version": 3,
+      "hash": ""
+    },
+    {
+      "id": "dark_city",
+      "name": "Dark City 2: Cyberpunk",
+      "biomeTag": "NEON METROPOLIS",
+      "description": "Futuristic rainy cyber streets, soaring skyscrapers and glowing neon billboards",
+      "bundleFile": "dark_city.bundle",
+      "thumbnailFile": "dark_city.png",
+      "sizeBytes": 118699253,
+      "sizeDisplay": "113.2 MB",
+      "version": 3,
+      "hash": ""
+    },
+    {
+      "id": "winter_valley",
+      "name": "Winter Environment",
+      "biomeTag": "FROZEN ALPINE",
+      "description": "Snow-blanketed pine forest, frosted boulders and crisp alpine trails",
+      "bundleFile": "winter_valley.bundle",
+      "thumbnailFile": "winter_valley.png",
+      "sizeBytes": 27865555,
+      "sizeDisplay": "26.6 MB",
+      "version": 3,
+      "hash": ""
+    },
+    {
+      "id": "rocky_desert",
+      "name": "Rocky Desert Canyon",
+      "biomeTag": "SUNSET CANYON",
+      "description": "Sunlit terracotta dunes, towering sandstone cliffs and arid canyon mesas",
+      "bundleFile": "rocky_desert.bundle",
+      "thumbnailFile": "rocky_desert.png",
+      "sizeBytes": 23464658,
+      "sizeDisplay": "22.4 MB",
+      "version": 3,
+      "hash": ""
+    },
+    {
+      "id": "scifi_space",
+      "name": "Orbital Lab",
+      "biomeTag": "DEEP SPACE",
+      "description": "Bright white-and-orange space lab with sealed sector doors and observation halls",
+      "bundleFile": "scifi_space.bundle",
+      "thumbnailFile": "scifi_space.png",
+      "sizeBytes": 62284928,
+      "sizeDisplay": "59.4 MB",
+      "version": 3,
+      "hash": ""
+    },
+    {
+      "id": "scifi_base",
+      "name": "Modular Moon Base",
+      "biomeTag": "MOON BASE",
+      "description": "Industrial base with yellow catwalks, giant pipes, cargo bays and blast doors",
+      "bundleFile": "scifi_base.bundle",
+      "thumbnailFile": "scifi_base.png",
+      "sizeBytes": 169605281,
+      "sizeDisplay": "161.7 MB",
+      "version": 3,
+      "hash": ""
+    }
+  ]
+}

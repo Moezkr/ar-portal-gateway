@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.6.3f1
+CRC: 986920229
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3a73e01f830580719e33291e8f517d45
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5080b36a206dcfdb8885909af8d29ecf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 0552e8853902f0e99d1f68d538d065b1
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_GeneratedWorlds/dark_city/World_dark_city.prefab
+Dependencies: []

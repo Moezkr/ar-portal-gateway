@@ -1,0 +1,42 @@
+# ---- Unity generated folders (recreated automatically, never commit) ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.utmp/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ---- IDE / solution files (Unity regenerates them) ----
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- Build outputs and phone test logs ----
+*.apk
+*.aab
+*.log
+build_*status.txt
+phone_*.txt
+phone_screen.png
+walk_log*.txt
+crashlytics-build.properties
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
